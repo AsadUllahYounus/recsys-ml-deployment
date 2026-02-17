@@ -1,0 +1,16 @@
+{
+  "popularity": {
+    "precision@5": 0.1806998939554613,
+    "recall@5": 0.04434342028819311,
+    "n_users_evaluated": 943
+  },
+  "svd": {
+    "precision@5": 0.1586426299045599,
+    "recall@5": 0.05064335327091598,
+    "n_users_evaluated": 943
+  },
+  "k_eval": 5,
+  "n_ratings": 100000,
+  "n_users": 943,
+  "n_items": 1682
+}
